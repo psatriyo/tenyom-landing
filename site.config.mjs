@@ -24,8 +24,8 @@ export default {
   // No trailing slash on siteUrl. basePath is "/" on a custom domain (then
   // add a CNAME file at the repository root); "/tenyom-landing/" on the
   // GitHub Pages default address psatriyo.github.io/tenyom-landing/.
-  siteUrl: "https://psatriyo.github.io",
-  basePath: "/tenyom-landing/",
+  siteUrl: "https://tenyom.com",
+  basePath: "/",
 
   // OPEN: founder's WhatsApp number, international format without "+" or
   // spaces, e.g. "6281234567890". Used by "Hubungi kami" and the concierge
